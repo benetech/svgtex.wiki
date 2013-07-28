@@ -58,7 +58,7 @@ Or sending the tex in POST body.
 $ wget http://localhost:16000/ --post-data="\sum_1^n n" -O gauss_sum.svg
 ```
 
-While running these examples in first console, where svgtex daemon is running, you should see some debug info:
+While running these examples, in first console where svgtex daemon is running, you should see some debug info:
 
 ```lang=plain
 2^x.. 3B query, OK 1809B result, took 2ms.
