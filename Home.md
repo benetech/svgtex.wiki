@@ -143,4 +143,5 @@ engine.process("\\sum_1^n n", function(tex, svg) {console.log(tex, svg);});
 ```
 
 Note that double backslash is escaped into a single one in JavaScript string.
-View source for more details, the code is small and simple and does the trick!
+
+View source for more details. The code is small and simple and does the trick!
