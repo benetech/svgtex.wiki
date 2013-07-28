@@ -97,6 +97,21 @@ done
 
 It took 200ms on my machine to regenerate these 11 basic examples. The main optimization in SvgTex is in fact that the virtual browser which runs MathJax on server side is not powered off on every request.
 
+Examples can be seen/downloaded from:
+
+- http://agrbin.github.io/svgtex/examples/cauchy-schwarz.tex.svg
+- http://agrbin.github.io/svgtex/examples/coins.tex.svg
+- http://agrbin.github.io/svgtex/examples/cross-product.tex.svg
+- http://agrbin.github.io/svgtex/examples/gauss-sum-displaystyle.tex.svg
+- http://agrbin.github.io/svgtex/examples/gauss-sum.tex.svg
+- http://agrbin.github.io/svgtex/examples/lorentz.tex.svg
+- http://agrbin.github.io/svgtex/examples/maxwell.tex.svg
+- http://agrbin.github.io/svgtex/examples/power.tex.svg
+- http://agrbin.github.io/svgtex/examples/ramanujan.tex.svg
+- http://agrbin.github.io/svgtex/examples/rogers-rmanujan-displaystyle.tex.svg
+- http://agrbin.github.io/svgtex/examples/rogers-rmanujan.tex.svg
+
+
 ### How to integrate
 
 The SvgTex is used in application `markup.xfer.hr` as a thrift (http://thrift.apache.org) service. Server, written in PHP, keeps a running instance of svgtex daemon and on each thrift request does the new HTTP request to a daemon to obtain result.
@@ -114,3 +129,18 @@ for inlined math, and
 ```
 
 for display styled math.
+
+### See how it works without phantomjs
+
+To understand the script more precisely, one can open `index.html` and `engine.js` in a web browser:
+
+http://agrbin.github.io/svgtex/
+
+At first, you will see rendering of an empty tex string. Later on, you can open up an developer console and type:
+
+```lang=javascript
+engine.process("\\sum_1^n n", function(tex, svg) {console.log(tex, svg);});
+```
+
+Note that double backslash is escaped into a single one in JavaScript string.
+View source for more details, the code is small and simple and does the trick!
