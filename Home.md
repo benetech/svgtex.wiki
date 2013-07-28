@@ -2,7 +2,7 @@
 
 ## Running phantomjs
 
-I will show how to install and run the script on a Debian system. First of all, let's install `phantomjs`. Although we can do this in our home directory without root privileges we will have to use these packages:
+I will show how to install and run the script on a linux system. First of all, let's install `phantomjs`. Although we can do this in our home directory without root privileges we will have to use these packages:
 
 ```lang=bash
 $ sudo apt-get install wget bzip2 libfreetype6 libfontconfig1 tar git
