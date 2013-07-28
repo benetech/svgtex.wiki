@@ -81,14 +81,36 @@ By default, `svgtex` will produce inlined `SVG` fragments, eg. images that shoul
 
 You can see the difference here:
 
-http://home.xfer.hr/~agrbin/svg/gauss-sum.tex.svg
-http://home.xfer.hr/~agrbin/svg/gauss-sum-displaystyle.tex.svg
+- http://agrbin.github.io/svgtex/examples/gauss-sum.tex.svg
+- http://agrbin.github.io/svgtex/examples/gauss-sum-displaystyle.tex.svg
 
 ### Examples and benchmark
 
-```lang=bash
+There is a folder `examples` in repos which contains few `.tex` examples with generated `.svg` files. To regenerate svg-s write a for loop in your shell while the daemon is running.
+
+```lang=sh
+cd examples;
 for i in *.tex; do
   wget http://localhost:16000/ --quiet --post-file=$i -O $i.svg;
 done
 ```
 
+It took 200ms on my machine to regenerate these 11 basic examples. The main optimization in SvgTex is in fact that the virtual browser which runs MathJax on server side is not powered off on every request.
+
+### How to integrate
+
+The SvgTex is used in application `markup.xfer.hr` as a thrift (http://thrift.apache.org) service. Server, written in PHP, keeps a running instance of svgtex daemon and on each thrift request does the new HTTP request to a daemon to obtain result.
+
+When injecting SVG to a HTML page, we use
+
+```lang=html
+<span style="font-size:100%; display:inline-block;">..SVG..</span>
+```
+
+for inlined math, and
+
+```lang=html
+<div style="text-align: center;">..SVG..</span>
+```
+
+for display styled math.
