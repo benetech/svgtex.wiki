@@ -1,4 +1,7 @@
-Overview of MathML Cloud Project based on svgtex: http://tinyurl.com/mathml-cloud-edupub
+Overview of MathML Cloud Project based on svgtex:
+http://tinyurl.com/mathml-cloud-edupub
 
-* Enhance http://wordpress.org/plugins/mathjax-latex/  plugin to support MathML Cloud API
-* 
+* Enhance http://wordpress.org/plugins/mathjax-latex/ plugin to support MathML Cloud API
+* Implement MathML to Nemeth Braille converter based on existing open source solutions
+* Submit a patch to open source EdX MOOC for integration with MathML Cloud
+* Integrate MathML Cloud with open source http://oerpub.orb
