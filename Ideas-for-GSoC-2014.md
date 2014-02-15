@@ -16,3 +16,10 @@ http://tinyurl.com/mathml-cloud-edupub
     * http://a11ymetadata.org
     * https://drupal.org/node/2075965
     * Related project for Wordpress: http://blog.futtta.be/category/wp-youtube-lyte/
+
+### Enhancements to Go Read Android eBook Reader for the Blind and Visually Impaired
+* Support TTS voicing of DAISY prodnotes and image alt properties
+    * http://github.com/benetech/fbreaderj
+    * http://www.daisy.org/z3986/structure/SG-DAISY3/part2-image.html
+    * https://play.google.com/store/apps/details?id=org.benetech.android&hl=en 
+
