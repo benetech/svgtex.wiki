@@ -15,7 +15,7 @@ http://tinyurl.com/mathml-cloud-edupub
     * http://blog.schema.org/2013/12/content-accessibility.html
     * http://a11ymetadata.org
     * https://drupal.org/node/2075965
-    * Related project for Wordpress: http://blog.futtta.be/category/wp-youtube-lyte/
+    * Similar completed project for WordPress: http://blog.futtta.be/category/wp-youtube-lyte/
 
 ### Enhancements to Go Read Android eBook Reader for the Blind and Visually Impaired
 * Support TTS voicing of DAISY prodnotes and image alt properties
