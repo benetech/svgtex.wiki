@@ -22,4 +22,4 @@ http://tinyurl.com/mathml-cloud-edupub
     * http://github.com/benetech/fbreaderj
     * http://www.daisy.org/z3986/structure/SG-DAISY3/part2-image.html
     * https://play.google.com/store/apps/details?id=org.benetech.android&hl=en 
-
+* Support of multi-language DAISY books
