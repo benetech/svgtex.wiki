@@ -3,15 +3,17 @@ Overview of MathML Cloud Project based on svgtex:
 http://tinyurl.com/mathml-cloud-edupub
 
 * Enhance http://wordpress.org/plugins/mathjax-latex/ plugin to support MathML Cloud API
+     * Provide option to process MathML/LaTex input via MathML Cloud API, which will be based on svgtex, instead of client side MathJax JavaScript library
+     * Option for SVG or PNG images with alt properties or desc elements via MathML Cloud API
 * Integrate MathML to Nemeth Braille converter based on existing open source solutions to enable users to read math in that format with refreshable braille display.
-* Mobile Client (iOS or Android) to our Poet application focused on math transcription to MathML
-    * Poet repo: https://github.com/benetech/ImageDescService
+    * Option to download math in as a .BRF file would appear on MathML Cloud landing pages
+    * https://wiki.mozilla.org/Accessibility/Math_Accessibility - most likely option is LibLouis, which would need to be integrated work with Node.js
+* Mobile Client (iOS or Android) to our Poet application focused on math transcription to MathML.
     * See http://diagramcenter.org/development/poet.html for more information on Poet.
-* Submit a patch to open source EdX MOOC for integration with MathML Cloud
-* Integrate MathML Cloud with OERPUB - an open source educational content authoring tool (http://oerpub.orb)
+    * Poet repo: https://github.com/benetech/ImageDescService
 
 ### Discovery of Accessible Content via Schema.org
-* Extend Drupal to support publishing of Schema.org accessibility metadata
+* Extend Drupal to support publishing of Schema.org accessibility metadata as RDFa or microdata
     * http://blog.schema.org/2013/12/content-accessibility.html
     * http://a11ymetadata.org
     * https://drupal.org/node/2075965
@@ -22,4 +24,7 @@ http://tinyurl.com/mathml-cloud-edupub
     * http://github.com/benetech/fbreaderj
     * http://www.daisy.org/z3986/structure/SG-DAISY3/part2-image.html
     * https://play.google.com/store/apps/details?id=org.benetech.android&hl=en 
-* Support of multi-language DAISY books
+* Support of multi-language DAISY books (e.g., books containing both Hindi and English)
+    * Support DAISY 3 language element
+    * http://www.daisy.org/z3986/structure/SG-DAISY3/index.html
+    * http://www.daisy.org/z3986/structure/SG-DAISY3/index-of-elements.html#lang
