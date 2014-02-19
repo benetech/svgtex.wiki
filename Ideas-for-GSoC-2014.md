@@ -15,17 +15,6 @@ GSoC students have an opportunity to create integrations between MathML Cloud an
     * See http://diagramcenter.org/development/poet.html for more information on Poet.
     * Poet repo: https://github.com/benetech/ImageDescService
 
-### Discovery of Accessible Content via Schema.org
-Schema.org defines for webmasters semantic markup/schemas that the major search engines have agreed on to enable search engines to provide more relevant results.  Schema.org was recently extended to include accessibility properties that enable people with disabilities to find content and applications that are accessible to them.  To learn more visit:
-* http://blog.schema.org/2013/12/content-accessibility.html
-* http://a11ymetadata.org
-
-GSoC students will have the opportunity to extend open source Drupal project to include 
-
-* Extend Drupal to support publishing of Schema.org accessibility metadata as RDFa or microdata
-    * https://drupal.org/node/2075965
-    * Similar completed project for WordPress: http://blog.futtta.be/category/wp-youtube-lyte/
-
 ### Enhancements to Go Read Android eBook Reader for the Blind and Visually Impaired
 * Support TTS voicing of DAISY prodnotes and image alt properties
     * http://github.com/benetech/fbreaderj
