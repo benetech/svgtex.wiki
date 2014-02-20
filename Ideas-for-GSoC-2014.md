@@ -16,7 +16,9 @@ GSoC students have an opportunity to create integrations between MathML Cloud an
     * Poet repo: https://github.com/benetech/ImageDescService
 
 ### Enhancements to Go Read Android eBook Reader for the Blind and Visually Impaired
-* Support TTS voicing of DAISY prodnotes and image alt properties
+Go Read is the premier app on Android for Blind and Vision Impaired readers. It integrates tightly with Benetech's Bookshare  - the largest library of accessible eBooks for people with print disabilities, which serves over 275K members worldwide. 
+
+* Support TTS voicing of DAISY image prodnotes and alt properties
     * http://github.com/benetech/fbreaderj
     * http://www.daisy.org/z3986/structure/SG-DAISY3/part2-image.html
     * https://play.google.com/store/apps/details?id=org.benetech.android&hl=en 
