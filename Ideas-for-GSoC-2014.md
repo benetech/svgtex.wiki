@@ -1,7 +1,7 @@
 ### Accessible Math for the Blind and Vision Impaired - MathML Cloud
 MathML Cloud seeks to make mathematics on the web and inside eBooks/eTextbooks accessible to people who are blind or have vision impairments.  Today math accessibility is hampered by limited support of MathML rendering in browsers and eBook reading systems.  Furthermore, limited options exist for making math accessible via Text-to-Speech (TTS), particularly in eBooks.  
 
-Development of MathML Cloud will be based on the current svgtex project (https://github.com/physikerwelt/mathoid) and will include integration of Google's open source ChromeVox project which provides utilities to convert MathML to TTS ready text (https://code.google.com/p/google-axs-chrome/source/browse/#svn%2Ftrunk%2Fchromevox).  To learn about MathML Cloud more visit: http://tinyurl.com/mathml-cloud-edupub.
+Development of MathML Cloud will be based on the current svgtex (aka Mathoid) project (https://github.com/physikerwelt/mathoid) and will include integration of Google's open source ChromeVox project which provides utilities to convert MathML to TTS ready text (https://code.google.com/p/google-axs-chrome/source/browse/#svn%2Ftrunk%2Fchromevox).  To learn about MathML Cloud more visit: http://tinyurl.com/mathml-cloud-edupub.
 
 GSoC students have an opportunity to create integrations between MathML Cloud and existing open source content management systems, such as Wordpress, extend the capabilities of MathML Cloud or develop mobile tools to help convert existing inaccessible images of mathematics into ones that are described and provide access to the source MathML.  More details are below:
 
