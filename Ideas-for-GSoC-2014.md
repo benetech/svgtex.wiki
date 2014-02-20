@@ -1,7 +1,7 @@
 ### Accessible Math for the Blind and Vision Impaired - MathML Cloud
 MathML Cloud seeks to make mathematics on the web and inside eBooks/eTextbooks accessible to people who are blind or have vision impairments.  Today math accessibility is hampered by limited support of MathML rendering in browsers and eBook reading systems.  Furthermore, limited options exist for making math accessible via Text-to-Speech (TTS), particularly in eBooks.  
 
-Development of MathML Cloud will be based on the current svgtex project (http://github.com/agrbin/svgtex) and will include integration of Google's open source ChromeVox project which provides utilities to convert MathML to TTS ready text (https://code.google.com/p/google-axs-chrome/source/browse/#svn%2Ftrunk%2Fchromevox).  To learn about MathML Cloud more visit: http://tinyurl.com/mathml-cloud-edupub.
+Development of MathML Cloud will be based on the current svgtex project (https://github.com/physikerwelt/mathoid) and will include integration of Google's open source ChromeVox project which provides utilities to convert MathML to TTS ready text (https://code.google.com/p/google-axs-chrome/source/browse/#svn%2Ftrunk%2Fchromevox).  To learn about MathML Cloud more visit: http://tinyurl.com/mathml-cloud-edupub.
 
 GSoC students have an opportunity to create integrations between MathML Cloud and existing open source content management systems, such as Wordpress, extend the capabilities of MathML Cloud or develop mobile tools to help convert existing inaccessible images of mathematics into ones that are described and provide access to the source MathML.  More details are below:
 
@@ -14,6 +14,9 @@ GSoC students have an opportunity to create integrations between MathML Cloud an
 * Mobile Client (iOS or Android) to our Poet application focused on math transcription to MathML.
     * See http://diagramcenter.org/development/poet.html for more information on Poet.
     * Poet repo: https://github.com/benetech/ImageDescService
+
+More information on svgtex:
+* https://github.com/TU-Berlin/mathoid-paper
 
 ### Enhancements to Go Read Android eBook Reader for the Blind and Visually Impaired
 Go Read is the premier app on Android for Blind and Vision Impaired readers. It integrates tightly with Benetech's Bookshare  - the largest library of accessible eBooks for people with print disabilities, which serves over 275K members worldwide. 
