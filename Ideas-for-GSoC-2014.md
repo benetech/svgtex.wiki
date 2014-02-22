@@ -29,3 +29,4 @@ Go Read is the premier app on Android for Blind and Vision Impaired readers. It 
     * Support DAISY 3 language element
     * http://www.daisy.org/z3986/structure/SG-DAISY3/index.html
     * http://www.daisy.org/z3986/structure/SG-DAISY3/index-of-elements.html#lang
+    * Support setting for TTS processing at paragraph or sentence level based on TTS engine used.  This is used to reduce pause between TTS processing periods.
