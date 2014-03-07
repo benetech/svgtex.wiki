@@ -8,6 +8,8 @@ Students are not expected to contribute to the development of the core MathML Cl
 * Enhance http://wordpress.org/plugins/mathjax-latex/ plugin to support MathML Cloud API
      * Provide option to process MathML/LaTex input via MathML Cloud API, which will be based on svgtex, instead of client side MathJax JavaScript library
      * Option for SVG or PNG images with alt properties or desc elements via MathML Cloud API
+     * Include http://schema.org/ImageObject accessibilityFeature properties with values of describedMath and MathML
+     * Bonus points for integrating https://github.com/gh-accessibility/JSWAVES math input tool for Wordpress authors, which supports MathML output
 * Integrate MathML to Nemeth Braille converter based on existing open source solutions to enable users to read math in that format with refreshable braille display.
     * Option to download math in as a .BRF file would appear on MathML Cloud landing pages
     * https://wiki.mozilla.org/Accessibility/Math_Accessibility - most likely option is LibLouis, which would need to be integrated work with Node.js
