@@ -17,6 +17,7 @@ Students are not expected to contribute to the development of the core MathML Cl
     * See http://diagramcenter.org/development/poet.html for more information on Poet.
     * Poet repo: https://github.com/benetech/ImageDescService
     * Multiple math entry options
+         * asciimath: http://www1.chapman.edu/~jipsen/mathml/asciimath.html
          * JSWAVES: https://github.com/gh-accessibility/JSWAVES, http://dl.dropboxusercontent.com/u/39156804/JSWAVES/index.html
          * TeXZilla: https://github.com/fred-wang/TeXZilla , http://fred-wang.github.io/TeXZilla/ , https://github.com/r-gaia-cs/TeXZilla-webapp
 
