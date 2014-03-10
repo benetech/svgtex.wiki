@@ -16,6 +16,10 @@ Students are not expected to contribute to the development of the core MathML Cl
 * Mobile Client (iOS or Android) to our Poet application focused on math transcription to MathML.  Poet is a tool for producers of accessible content to describe and transcribe inaccessible images in textbooks.  We would like to create a lightweight mobile version of Poet purely focused on transcription of inaccessible images of mathematical equations into MathML, which can processed by MathML Cloud.  This tool could be used by volunteers from anywhere to better leverage crowdsourcing of accessibility in textbooks with mathematical expressions.
     * See http://diagramcenter.org/development/poet.html for more information on Poet.
     * Poet repo: https://github.com/benetech/ImageDescService
+    * Multiple math entry options
+         * JSWAVES: https://github.com/gh-accessibility/JSWAVES, http://dl.dropboxusercontent.com/u/39156804/JSWAVES/index.html
+         * TeXZilla: https://github.com/fred-wang/TeXZilla , http://fred-wang.github.io/TeXZilla/ 
+
 
 More information on svgtex:
 * https://github.com/TU-Berlin/mathoid-paper
